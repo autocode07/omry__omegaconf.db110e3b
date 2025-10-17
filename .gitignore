@@ -1,0 +1,15 @@
+.cache
+*.pyc
+.pytest_cache
+.tox
+build
+dist
+omegaconf.egg-info
+venv
+.envrc
+.idea
+TODO
+.ipynb_checkpoints
+.coveralls.yml
+.coverage
+.eggs
